@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr" class=" bg-white">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeu ninja</title>
+    <!-- <link rel="icon" type="image/png" sizes="32x32" href="../Image/LOGO_07.png">  -->
+    <link rel="stylesheet" href="../CSS/bootstrap.css">
+    <!-- <link rel="stylesheet" href="../fontAwesome/css/all.css"> -->
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body id="page-top"> 
+   <div class=" container-fluid">
+        <div class="container-fluid ty-over-6 d-flex flex-wra justify-content-center">
+            <!-- Energie player1 -->
+            <div class=" my-auto pl-3" id="Player">
+                <div class="" id="Invible-health-player">
+                    <div class="" id="health-player"></div>
+                </div>
+            </div>
+            <!-- Timer ou Chrono -->
+            <div class="bg-warning" id="Timer">
+                <div id="Chrono">
+                    99
+                </div>
+            </div>
+
+            <!-- Energie enemi  -->
+            <div class="my-auto pr-3" id="Enemy">
+                <div class="" id="Invible-health-enemi">
+                    <div class="bg-primary" id="health-enemi"></div>
+                </div>
+            </div>
+        </div>
+        <div id="Resultat">
+        </div>
+        <canvas class="container-fluid py-under">
+        </canvas>
+   </div>
+</body>
+</html>
+
+<script src="../Js/jquery.js"></script>
+<script src="../JS/jquery.min.js"></script>
+<!-- <script src="../fontAwesome/js/all.js"></script> -->
+<script src="../JS/bootstrap.js"></script>
+<script src="../JS/Sprite.js"></script>
+<script src="../JS/Fight.js"></script>
+<script src="../JS/index.js"></script>

@@ -1,0 +1,98 @@
+
+.ty-over-6{
+    transform: translateY(50px);
+}
+
+/* Modification du bloc contenant le chrono  */
+#Timer{
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 20%;
+    height: 60px;
+    border-radius: 10px;
+}
+
+#Chrono{
+    font-family: 'trebuchet ms';
+    color: #fff;
+    font-size: 25px;
+    transform: translateY(-1px);
+    letter-spacing: 1.5px;
+}
+
+#Player{
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end !important;
+    width: 100%;
+    height: 30px;
+    border-radius: 70px 0 0 70px;
+}
+#Enemy{
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    height: 30px;
+    border-radius: 0px 70px 70px 0;
+}
+
+#Invible-health-player{
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    background-color: #353535;
+    border-radius: 70px 0 0 70px;
+    overflow: hidden !important;
+}
+#Invible-health-enemi{
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    background-color: #353535;
+    border-radius: 0px 70px 70px 0;
+    overflow: hidden !important;
+}
+
+/* Modification du bloc concernant la vie du PLAYER */
+#health-player{
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    background-color: #dc3545;
+}
+/* Modification du bloc concernant la vie du ENEMY */
+#health-enemi{
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background-color: #dc3545;
+}
+
+.py-under{
+    margin-top: -25px !important;
+}
+#Resultat{
+    position: absolute;
+    color: #fff;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    font-size: 23px;
+    font-family: 'trebuchet ms';
+}
